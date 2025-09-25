@@ -1,0 +1,11 @@
+name: my-test-app
+base: core22
+# Missing version, summary, description
+apps:
+  my-app:
+    command: bin/my-app
+    command-chain:
+      - invalid@characters!
+architectures:
+  - build-on: [amd64]
+    build-for: [amd64, arm64]  # Invalid: multiple build-for
